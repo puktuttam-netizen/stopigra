@@ -1,0 +1,11 @@
+{
+  "appId": "com.yourcompany.stopigra",
+  "appName": "Стоп Игра",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0
+    }
+  }
+}
